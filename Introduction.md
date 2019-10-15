@@ -1,7 +1,3 @@
-### Introduction
-
-***
-
 #### GenePiper is a stand alone R shiny application for NGS data mining. 
 
 NGS becomes routine approach for many research area. Researchers face the challenge of mining meaningful pattern in the NGS data pool. Thanks to the effort paid by the scientists and developers, many open source tools available
