@@ -1,1 +1,1 @@
-Welcome to the genepiper wiki!
+Welcome to the GenePiper wiki!
